@@ -18,6 +18,8 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |content|string|not null|
+|title|string|not null|
+|body|string|not null|
 |url|string||
 |author_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
