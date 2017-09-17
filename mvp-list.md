@@ -1,1 +1,1 @@
-expressr, a Tumblr clone, is a social media applicatoin that allows users to publicly share short snippets of text that can be viewed an liked by other users.
+expressr, a Tumblr clone, is a social media application that allows users to publicly share short snippets of text that can be viewed an liked by other users.
