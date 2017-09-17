@@ -1,4 +1,5 @@
-|column name|data type|details
+# users
+|column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
 |username|string|not null, indexed|
@@ -7,4 +8,23 @@
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
-|updated_at|datetime|no null|
+|updated_at|datetime|not null|
+
+
+#posts
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|content|string|not null|
+|author_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+
+#likes
+|column name|data type|details|
+|id|integer|not null, primary key|
+|post_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
