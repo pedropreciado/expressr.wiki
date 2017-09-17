@@ -4,9 +4,9 @@ Welcome to the expressr wiki!
 
 [expressr Heroku]()
 
-[MVP list](mvp-list)
-[Schema](schema)
-[Routes](routes)
-[Sample State](sample-state)
-[Component Hierarchy](component-hierarchy)
-[Wireframes](wireframes)
++ [MVP list](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
++ [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframes](wireframes)
