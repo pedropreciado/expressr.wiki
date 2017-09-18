@@ -24,7 +24,7 @@ Note: All other components are rendered inside of `MainPage`
   + Components:
     + `PostIndexItem`
       + State: `posts[:id]`, `users[:id]`, `ui`
-+ `ProfileIndexContainer` + `PostIndex`
++ `MainPageIndexContainer` + `PostIndex`
   + Route: `/#/users/:userId`
   + State: `posts`, `users`
   + Components:
