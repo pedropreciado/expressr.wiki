@@ -13,6 +13,11 @@
 + `PATCH /api/posts/:id` - edit a post
 + `DELETE /api/posts/:id` - remove a post
 
+### `follows`
++ `GET /api/posts` - return all followees
++ `POST /api/follows` - adds a follower
++ `DELETE /api/posts/:id` - remove a follower 
+
 ### `likes`
 + `POST /api/likes` - like a post
 + `DELETE /api/likes` - unlike a post
