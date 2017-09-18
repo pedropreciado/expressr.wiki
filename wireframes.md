@@ -1,5 +1,3 @@
-## User Authentication
-
 ## Session Form
 
 ![](https://raw.githubusercontent.com/pedropreciado/expressr/master/docs/wireframes/session_form.png)
