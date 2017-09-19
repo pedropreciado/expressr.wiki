@@ -34,7 +34,7 @@ Note: likes does not include `GET` route because we will have these routes rende
 
 + `/login`
 + `/signup`
-+ `/users/:userId/feed` - post feed, homepage
++ `/users/feed` - post feed, homepage
 + `/users/:userId` - user profile
 + `/posts/new` - create a post
 + `/posts/:postId` - post show
