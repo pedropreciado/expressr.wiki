@@ -7,7 +7,11 @@
       1: {
         id: 1,
         body: "dank memes",
-        author_id: 11,
+        author: {
+          id: 11,
+          username: "topramen",
+          img_url: "https://images-na.ssl-images-amazon.com/images/I/A13waxBxEWL._SX355_.jpg"
+        }
         likes: 12,
         // current_user_likes allows us to know whether to post or delete a user's like!
         current_user_likes: false
@@ -16,14 +20,22 @@
         id: 2,
         body: "When nobody helps you on a group project",
         url: "// image url"
-        author_id: 25,
+        author: {
+          id: 23,
+          username: "soccerguy94",
+          img_url: "http://www.bmysl.org/_uploads/57f6aca5626dcd71524f9628/soccer.jpg"
+        }
         likes: 45,
         current_user_likes: true
       },
       3: {
         id: 3,
         body: "i put the hot in photo",
-        author_id: 25,
+        author_id: {
+          id: 25,
+          username: "lemonhead",
+          img_url: "https://www.organicfacts.net/wp-content/uploads/2013/05/Lemon3-1020x765.jpg"
+        }
         likes: 16,
         current_user_likes: true
       }
