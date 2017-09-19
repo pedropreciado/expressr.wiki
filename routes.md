@@ -14,13 +14,13 @@
 + `DELETE /api/posts/:id` - remove a post
 
 ### `follows`
-+ `GET /api/posts` - return all followees
-+ `POST /api/follows` - adds a follower
-+ `DELETE /api/posts/:id` - remove a follower 
++ `GET /api/users/:id/followers` - return all followees
++ `POST /api/user/:id/followers` - adds a follower
++ `DELETE /api/user/:id/followers/:id` - remove a follower 
 
 ### `likes`
 + `POST /api/likes` - like a post
-+ `DELETE /api/likes` - unlike a post
++ `DELETE /api/likes/:id` - unlike a post
 
 Note: likes does not include `GET` route because we will have these routes render the `api/posts/show.json.jbuilder` view. See [Sample State](sample state)
 
