@@ -13,6 +13,7 @@
           img_url: "https://images-na.ssl-images-amazon.com/images/I/A13waxBxEWL._SX355_.jpg"
         }
         likes: 12,
+        property: "text",
         // current_user_likes allows us to know whether to post or delete a user's like!
         current_user_likes: false
       },
@@ -26,6 +27,7 @@
           img_url: "http://www.bmysl.org/_uploads/57f6aca5626dcd71524f9628/soccer.jpg"
         }
         likes: 45,
+        property: "image",
         current_user_likes: true
       },
       3: {
@@ -35,7 +37,8 @@
           id: 25,
           username: "lemonhead",
           img_url: "https://www.organicfacts.net/wp-content/uploads/2013/05/Lemon3-1020x765.jpg"
-        }
+        },
+        property: "text",        
         likes: 16,
         current_user_likes: true
       }
