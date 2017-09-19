@@ -29,6 +29,7 @@ id|integer|not null|
 |body|string|not null|
 |url|string||
 |author_id|integer|not null, indexed, foreign key|
+|property|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
