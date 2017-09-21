@@ -9,7 +9,7 @@ expressr, a Tumblr clone, is a social media application that allows users to pub
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
 5. Feed
-+ Users have a private dashboard of other user's posts and a public profile of their own posts
++ Users have a private dashboard of other user's posts
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
