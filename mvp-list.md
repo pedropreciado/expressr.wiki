@@ -3,7 +3,7 @@ expressr, a Tumblr clone, is a social media application that allows users to pub
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku
-4. Post Form 
+4. Posts
 + User can create, view (index and show), and edit posts
 + Adequate styling
 + Smooth, bug-free navigation
