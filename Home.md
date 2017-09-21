@@ -2,7 +2,7 @@ Welcome to the expressr wiki!
 
 # expressr Proposal
 
-[expressr Heroku](expressr.herokuapp.com)
+[expressr on Heroku](https://expressr.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
