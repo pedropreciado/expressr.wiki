@@ -2,8 +2,7 @@
 
 ```
 {
-  entities: {
-    posts: {
+  posts: {
       1: {
         id: 1,
         body: "dank memes",
@@ -41,8 +40,7 @@
        content: "text",        
         likes: 16,
         current_user_likes: true
-      }
-    },
+      },
     users: {
       11: {
         id: 11,
